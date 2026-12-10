@@ -1,0 +1,386 @@
+[
+ {
+  "file": "ayah-markers__font-001-regular.svg",
+  "id": "ayah-markers/font-001-regular",
+  "license": "OFL-1.1",
+  "viewBox": "0 0 99.456 100"
+ },
+ {
+  "file": "ayah-markers__font-002-bold.svg",
+  "id": "ayah-markers/font-002-bold",
+  "license": "OFL-1.1",
+  "viewBox": "0 0 109.1572 100"
+ },
+ {
+  "file": "ayah-markers__font-002-regular.svg",
+  "id": "ayah-markers/font-002-regular",
+  "license": "OFL-1.1",
+  "viewBox": "0 0 109.2553 100"
+ },
+ {
+  "file": "ayah-markers__font-003-black.svg",
+  "id": "ayah-markers/font-003-black",
+  "license": "OFL-1.1",
+  "viewBox": "0 0 91.5949 100"
+ },
+ {
+  "file": "ayah-markers__font-003-bold.svg",
+  "id": "ayah-markers/font-003-bold",
+  "license": "OFL-1.1",
+  "viewBox": "0 0 92.5977 100"
+ },
+ {
+  "file": "ayah-markers__font-003-extrabold.svg",
+  "id": "ayah-markers/font-003-extrabold",
+  "license": "OFL-1.1",
+  "viewBox": "0 0 92.0535 100"
+ },
+ {
+  "file": "ayah-markers__font-003-extralight.svg",
+  "id": "ayah-markers/font-003-extralight",
+  "license": "OFL-1.1",
+  "viewBox": "0 0 95.1466 100"
+ },
+ {
+  "file": "ayah-markers__font-003-light.svg",
+  "id": "ayah-markers/font-003-light",
+  "license": "OFL-1.1",
+  "viewBox": "0 0 94.5887 100"
+ },
+ {
+  "file": "ayah-markers__font-003-medium.svg",
+  "id": "ayah-markers/font-003-medium",
+  "license": "OFL-1.1",
+  "viewBox": "0 0 93.5151 100"
+ },
+ {
+  "file": "ayah-markers__font-003-regular.svg",
+  "id": "ayah-markers/font-003-regular",
+  "license": "OFL-1.1",
+  "viewBox": "0 0 94.0423 100"
+ },
+ {
+  "file": "ayah-markers__font-003-semibold.svg",
+  "id": "ayah-markers/font-003-semibold",
+  "license": "OFL-1.1",
+  "viewBox": "0 0 92.9348 100"
+ },
+ {
+  "file": "ayah-markers__font-003-thin.svg",
+  "id": "ayah-markers/font-003-thin",
+  "license": "OFL-1.1",
+  "viewBox": "0 0 95.7361 100"
+ },
+ {
+  "file": "ayah-markers__font-004-bold.svg",
+  "id": "ayah-markers/font-004-bold",
+  "license": "OFL-1.1",
+  "viewBox": "0 0 100 100"
+ },
+ {
+  "file": "ayah-markers__font-004-extralight.svg",
+  "id": "ayah-markers/font-004-extralight",
+  "license": "OFL-1.1",
+  "viewBox": "0 0 100 100"
+ },
+ {
+  "file": "ayah-markers__font-004-light.svg",
+  "id": "ayah-markers/font-004-light",
+  "license": "OFL-1.1",
+  "viewBox": "0 0 100 100"
+ },
+ {
+  "file": "ayah-markers__font-004-medium.svg",
+  "id": "ayah-markers/font-004-medium",
+  "license": "OFL-1.1",
+  "viewBox": "0 0 100 100"
+ },
+ {
+  "file": "ayah-markers__font-004-regular.svg",
+  "id": "ayah-markers/font-004-regular",
+  "license": "OFL-1.1",
+  "viewBox": "0 0 100 100"
+ },
+ {
+  "file": "ayah-markers__font-004-semibold.svg",
+  "id": "ayah-markers/font-004-semibold",
+  "license": "OFL-1.1",
+  "viewBox": "0 0 100 100"
+ },
+ {
+  "file": "ayah-markers__font-004-thin.svg",
+  "id": "ayah-markers/font-004-thin",
+  "license": "OFL-1.1",
+  "viewBox": "0 0 100 100"
+ },
+ {
+  "file": "ayah-markers__font-005-regular.svg",
+  "id": "ayah-markers/font-005-regular",
+  "license": "OFL-1.1",
+  "viewBox": "0 0 88.8904 100"
+ },
+ {
+  "file": "ayah-markers__font-006-regular.svg",
+  "id": "ayah-markers/font-006-regular",
+  "license": "OFL-1.1",
+  "viewBox": "0 0 94.8833 100"
+ },
+ {
+  "file": "ayah-markers__font-007-bold.svg",
+  "id": "ayah-markers/font-007-bold",
+  "license": "OFL-1.1",
+  "viewBox": "0 0 106.0827 100"
+ },
+ {
+  "file": "ayah-markers__font-007-medium.svg",
+  "id": "ayah-markers/font-007-medium",
+  "license": "OFL-1.1",
+  "viewBox": "0 0 101.4854 100"
+ },
+ {
+  "file": "ayah-markers__font-007-regular.svg",
+  "id": "ayah-markers/font-007-regular",
+  "license": "OFL-1.1",
+  "viewBox": "0 0 100 100"
+ },
+ {
+  "file": "ayah-markers__font-008-black.svg",
+  "id": "ayah-markers/font-008-black",
+  "license": "OFL-1.1",
+  "viewBox": "0 0 108.9445 100"
+ },
+ {
+  "file": "ayah-markers__font-008-bold.svg",
+  "id": "ayah-markers/font-008-bold",
+  "license": "OFL-1.1",
+  "viewBox": "0 0 107.6104 100"
+ },
+ {
+  "file": "ayah-markers__font-008-extralight.svg",
+  "id": "ayah-markers/font-008-extralight",
+  "license": "OFL-1.1",
+  "viewBox": "0 0 104.103 100"
+ },
+ {
+  "file": "ayah-markers__font-008-light.svg",
+  "id": "ayah-markers/font-008-light",
+  "license": "OFL-1.1",
+  "viewBox": "0 0 104.1668 100"
+ },
+ {
+  "file": "ayah-markers__font-008-medium.svg",
+  "id": "ayah-markers/font-008-medium",
+  "license": "OFL-1.1",
+  "viewBox": "0 0 105 100"
+ },
+ {
+  "file": "ayah-markers__font-009-medium.svg",
+  "id": "ayah-markers/font-009-medium",
+  "license": "OFL-1.1",
+  "viewBox": "0 0 94.9008 100"
+ },
+ {
+  "file": "ayah-markers__font-010-regular-bold.svg",
+  "id": "ayah-markers/font-010-regular-bold",
+  "license": "OFL-1.1",
+  "viewBox": "0 0 85.9377 100"
+ },
+ {
+  "file": "ayah-markers__font-011-regular-bold.svg",
+  "id": "ayah-markers/font-011-regular-bold",
+  "license": "OFL-1.1",
+  "viewBox": "0 0 80.5112 100"
+ },
+ {
+  "file": "ayah-markers__font-012-extralight.svg",
+  "id": "ayah-markers/font-012-extralight",
+  "license": "OFL-1.1",
+  "viewBox": "0 0 99.9238 100"
+ },
+ {
+  "file": "ayah-markers__font-012-light.svg",
+  "id": "ayah-markers/font-012-light",
+  "license": "OFL-1.1",
+  "viewBox": "0 0 99.9238 100"
+ },
+ {
+  "file": "ayah-markers__font-012-regular-black.svg",
+  "id": "ayah-markers/font-012-regular-black",
+  "license": "OFL-1.1",
+  "viewBox": "0 0 99.9238 100"
+ },
+ {
+  "file": "ayah-markers__font-012-thin.svg",
+  "id": "ayah-markers/font-012-thin",
+  "license": "OFL-1.1",
+  "viewBox": "0 0 99.9238 100"
+ },
+ {
+  "file": "ayah-markers__font-013-bold.svg",
+  "id": "ayah-markers/font-013-bold",
+  "license": "OFL-1.1",
+  "viewBox": "0 0 79.7683 100"
+ },
+ {
+  "file": "ayah-markers__font-013-medium.svg",
+  "id": "ayah-markers/font-013-medium",
+  "license": "OFL-1.1",
+  "viewBox": "0 0 78.3258 100"
+ },
+ {
+  "file": "ayah-markers__font-013-regular.svg",
+  "id": "ayah-markers/font-013-regular",
+  "license": "OFL-1.1",
+  "viewBox": "0 0 77.6231 100"
+ },
+ {
+  "file": "ayah-markers__font-013-semibold.svg",
+  "id": "ayah-markers/font-013-semibold",
+  "license": "OFL-1.1",
+  "viewBox": "0 0 79.0656 100"
+ },
+ {
+  "file": "ayah-markers__mushaf-douri.svg",
+  "id": "ayah-markers/mushaf-douri",
+  "license": "LicenseRef-KFGQPC",
+  "viewBox": "0 0 77.143 100"
+ },
+ {
+  "file": "ayah-markers__mushaf-hafs-adi.svg",
+  "id": "ayah-markers/mushaf-hafs-adi",
+  "license": "LicenseRef-KFGQPC",
+  "viewBox": "0 0 76.14 100"
+ },
+ {
+  "file": "ayah-markers__mushaf-hafs-madinah-kabir.svg",
+  "id": "ayah-markers/mushaf-hafs-madinah-kabir",
+  "license": "LicenseRef-KFGQPC",
+  "viewBox": "0 0 76.754 100"
+ },
+ {
+  "file": "ayah-markers__mushaf-hafs-madinah-mumtaza.svg",
+  "id": "ayah-markers/mushaf-hafs-madinah-mumtaza",
+  "license": "LicenseRef-KFGQPC",
+  "viewBox": "0 0 76.699 100"
+ },
+ {
+  "file": "ayah-markers__mushaf-qalon.svg",
+  "id": "ayah-markers/mushaf-qalon",
+  "license": "LicenseRef-KFGQPC",
+  "viewBox": "0 0 73.162 100"
+ },
+ {
+  "file": "ayah-markers__mushaf-shubah.svg",
+  "id": "ayah-markers/mushaf-shubah",
+  "license": "LicenseRef-KFGQPC",
+  "viewBox": "0 0 76.409 100"
+ },
+ {
+  "file": "ayah-markers__mushaf-sousi.svg",
+  "id": "ayah-markers/mushaf-sousi",
+  "license": "LicenseRef-KFGQPC",
+  "viewBox": "0 0 77.113 100"
+ },
+ {
+  "file": "ayah-markers__mushaf-warsh.svg",
+  "id": "ayah-markers/mushaf-warsh",
+  "license": "LicenseRef-KFGQPC",
+  "viewBox": "0 0 72.043 100"
+ },
+ {
+  "file": "page-frames__mushaf-douri.svg",
+  "id": "page-frames/mushaf-douri",
+  "license": "LicenseRef-KFGQPC",
+  "viewBox": "0 0 65.591 100"
+ },
+ {
+  "file": "page-frames__mushaf-hafs-adi.svg",
+  "id": "page-frames/mushaf-hafs-adi",
+  "license": "LicenseRef-KFGQPC",
+  "viewBox": "0 0 64.419 100"
+ },
+ {
+  "file": "page-frames__mushaf-hafs-madinah-kabir.svg",
+  "id": "page-frames/mushaf-hafs-madinah-kabir",
+  "license": "LicenseRef-KFGQPC",
+  "viewBox": "0 0 63.79 100"
+ },
+ {
+  "file": "page-frames__mushaf-hafs-madinah-mumtaza.svg",
+  "id": "page-frames/mushaf-hafs-madinah-mumtaza",
+  "license": "LicenseRef-KFGQPC",
+  "viewBox": "0 0 69.084 100"
+ },
+ {
+  "file": "page-frames__mushaf-qalon.svg",
+  "id": "page-frames/mushaf-qalon",
+  "license": "LicenseRef-KFGQPC",
+  "viewBox": "0 0 68.317 100"
+ },
+ {
+  "file": "page-frames__mushaf-shubah.svg",
+  "id": "page-frames/mushaf-shubah",
+  "license": "LicenseRef-KFGQPC",
+  "viewBox": "0 0 65.7 100"
+ },
+ {
+  "file": "page-frames__mushaf-sousi.svg",
+  "id": "page-frames/mushaf-sousi",
+  "license": "LicenseRef-KFGQPC",
+  "viewBox": "0 0 66.52 100"
+ },
+ {
+  "file": "page-frames__mushaf-warsh.svg",
+  "id": "page-frames/mushaf-warsh",
+  "license": "LicenseRef-KFGQPC",
+  "viewBox": "0 0 68.317 100"
+ },
+ {
+  "file": "surah-headers__mushaf-douri.svg",
+  "id": "surah-headers/mushaf-douri",
+  "license": "LicenseRef-KFGQPC",
+  "viewBox": "0 0 857.714 100"
+ },
+ {
+  "file": "surah-headers__mushaf-hafs-adi.svg",
+  "id": "surah-headers/mushaf-hafs-adi",
+  "license": "LicenseRef-KFGQPC",
+  "viewBox": "0 0 872.674 100"
+ },
+ {
+  "file": "surah-headers__mushaf-hafs-madinah-kabir.svg",
+  "id": "surah-headers/mushaf-hafs-madinah-kabir",
+  "license": "LicenseRef-KFGQPC",
+  "viewBox": "0 0 811.409 100"
+ },
+ {
+  "file": "surah-headers__mushaf-hafs-madinah-mumtaza.svg",
+  "id": "surah-headers/mushaf-hafs-madinah-mumtaza",
+  "license": "LicenseRef-KFGQPC",
+  "viewBox": "0 0 854.688 100"
+ },
+ {
+  "file": "surah-headers__mushaf-qalon.svg",
+  "id": "surah-headers/mushaf-qalon",
+  "license": "LicenseRef-KFGQPC",
+  "viewBox": "0 0 863.429 100"
+ },
+ {
+  "file": "surah-headers__mushaf-shubah.svg",
+  "id": "surah-headers/mushaf-shubah",
+  "license": "LicenseRef-KFGQPC",
+  "viewBox": "0 0 872.674 100"
+ },
+ {
+  "file": "surah-headers__mushaf-sousi.svg",
+  "id": "surah-headers/mushaf-sousi",
+  "license": "LicenseRef-KFGQPC",
+  "viewBox": "0 0 782.54 100"
+ },
+ {
+  "file": "surah-headers__mushaf-warsh.svg",
+  "id": "surah-headers/mushaf-warsh",
+  "license": "LicenseRef-KFGQPC",
+  "viewBox": "0 0 863.429 100"
+ }
+]

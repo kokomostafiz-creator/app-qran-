@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="800" height="1200"
+     viewBox="0 0 800 1200">
+
+  <defs>
+    <!-- الزخرفة الركنية -->
+    <g id="corner" fill="none"
+       stroke="#17130F" stroke-width="2.2"
+       stroke-linejoin="round">
+
+      <path d="M10 150 Q10 30 150 10"/>
+      <path d="M15 110 Q65 105 55 55 Q105 65 110 15"/>
+      <path d="M30 130 Q75 120 85 85 Q120 75 130 30"/>
+
+      <path d="M25 75 Q45 35 80 45 Q65 70 25 75Z"/>
+      <path d="M25 75 Q45 115 80 105 Q65 80 25 75Z"/>
+
+      <path d="M65 45 Q90 15 115 35 Q95 60 65 45Z"/>
+      <path d="M65 105 Q90 135 115 115 Q95 90 65 105Z"/>
+
+      <path d="M100 75 Q75 50 95 40 Q115 35 120 55
+               Q140 65 120 80 Q115 105 95 95 Q75 90 100 75Z"/>
+
+      <circle cx="105" cy="72" r="6"/>
+
+      <path d="M15 75 Q-5 55 15 40 Q35 35 35 55"/>
+      <path d="M15 75 Q-5 95 15 110 Q35 115 35 95"/>
+    </g>
+
+    <!-- زهرة إسلامية -->
+    <g id="flower" fill="none"
+       stroke="#17130F" stroke-width="2">
+      <circle r="7"/>
+      <path d="M0 -7 Q-18 -30 0 -25 Q18 -30 0 -7Z"/>
+      <path d="M7 0 Q30 -18 25 0 Q30 18 7 0Z"/>
+      <path d="M0 7 Q18 30 0 25 Q-18 30 0 7Z"/>
+      <path d="M-7 0 Q-30 18 -25 0 Q-30 -18 -7 0Z"/>
+    </g>
+
+    <!-- زخرفة فاصل -->
+    <g id="separator" fill="none"
+       stroke="#17130F" stroke-width="2">
+      <path d="M0 25 H150 Q175 25 200 5
+               Q225 25 250 25 H500"/>
+      <path d="M0 35 H150 Q175 35 200 55
+               Q225 35 250 35 H500"
+            stroke-width="1.2"/>
+      <path d="M250 5 L265 30 L250 55 L235 30Z"/>
+      <circle cx="250" cy="30" r="7"/>
+      <path d="M100 25 Q75 0 50 25 Q75 50 100 25Z"/>
+      <path d="M400 25 Q425 0 450 25 Q425 50 400 25Z"/>
+    </g>
+  </defs>
+
+  <!-- الإطار الخارجي -->
+  <rect x="12" y="12" width="776" height="1176"
+        rx="8" fill="none"
+        stroke="#17130F" stroke-width="3"/>
+
+  <rect x="23" y="23" width="754" height="1154"
+        rx="5" fill="none"
+        stroke="#17130F" stroke-width="1.5"/>
+
+  <rect x="35" y="35" width="730" height="1130"
+        rx="3" fill="none"
+        stroke="#17130F" stroke-width="0.8"/>
+
+  <!-- الأركان الأربعة -->
+  <use xlink:href="#corner" x="25" y="25"/>
+  <use xlink:href="#corner"
+       transform="translate(775 25) scale(-1 1)"/>
+
+  <use xlink:href="#corner"
+       transform="translate(25 1175) scale(1 -1)"/>
+
+  <use xlink:href="#corner"
+       transform="translate(775 1175) scale(-1 -1)"/>
+
+  <!-- الزخرفة العلوية -->
+  <path d="M170 38 H330 M470 38 H630"
+        fill="none" stroke="#17130F" stroke-width="1.5"/>
+
+  <g transform="translate(400 38)">
+    <use xlink:href="#flower"/>
+  </g>
+
+  <!-- إطار اسم السورة -->
+  <g fill="none" stroke="#17130F"
+     stroke-width="2.2">
+    <rect x="145" y="165" width="510"
+          height="85" rx="5"/>
+
+    <rect x="155" y="175" width="490"
+          height="65" rx="3"
+          stroke-width="1.2"/>
+
+    <path d="M145 207 H110 L95 190 L80 207
+             L95 224 H110"/>
+
+    <path d="M655 207 H690 L705 190 L720 207
+             L705 224 H690"/>
+  </g>
+
+  <g transform="translate(85 207)">
+    <use xlink:href="#flower"/>
+  </g>
+
+  <g transform="translate(715 207)">
+    <use xlink:href="#flower"/>
+  </g>
+
+  <!-- زخرفة منطقة البسملة -->
+  <use xlink:href="#separator"
+       transform="translate(150 295)"/>
+
+  <!-- جوانب منطقة النص -->
+  <path d="M55 370 V1030"
+        fill="none" stroke="#17130F"
+        stroke-width="1" stroke-dasharray="2 10"/>
+
+  <path d="M745 370 V1030"
+        fill="none" stroke="#17130F"
+        stroke-width="1" stroke-dasharray="2 10"/>
+
+  <g transform="translate(55 390)">
+    <use xlink:href="#flower"/>
+  </g>
+
+  <g transform="translate(745 390)">
+    <use xlink:href="#flower"/>
+  </g>
+
+  <g transform="translate(55 1010)">
+    <use xlink:href="#flower"/>
+  </g>
+
+  <g transform="translate(745 1010)">
+    <use xlink:href="#flower"/>
+  </g>
+
+  <!-- الزخرفة السفلية -->
+  <use xlink:href="#separator"
+       transform="translate(150 1080)"/>
+
+  <path d="M170 1162 H330 M470 1162 H630"
+        fill="none" stroke="#17130F"
+        stroke-width="1.5"/>
+
+  <g transform="translate(400 1162)">
+    <use xlink:href="#flower"/>
+  </g>
+
+</svg>

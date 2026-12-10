@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="quran_widget_description">تابع القراءة وآخر موضع وصلت إليه</string>
+    <string name="quran_widget_small_description">آخر سورة ورقم الصفحة</string>
+    <string name="quran_widget_medium_description">آخر قراءة وتقدم الختمة</string>
+    <string name="quran_widget_wide_description">اختصار سريع لمتابعة القراءة</string>
+</resources>

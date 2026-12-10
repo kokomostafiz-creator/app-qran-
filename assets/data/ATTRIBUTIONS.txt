@@ -1,0 +1,17 @@
+Sources of the bundled Quran data:
+
+1. Quran text (Hafs, King Fahd Glorious Quran Printing Complex script, qpc-hafs):
+   Quranpedia.net - https://api.quranpedia.net/dumps/LICENSE.md
+   Used in the dataset: https://github.com/risan/quran-json (CC BY-SA 4.0)
+
+2. Mushaf page boundaries (Madani Mushaf, 604 pages):
+   quran-meta by Quran Center - https://github.com/quran-center/quran-meta (MIT)
+
+3. Surah names and metadata:
+   Tanzil - https://tanzil.net/docs/text_license (CC BY 3.0)
+
+Audio recitations are streamed from EveryAyah.com. Its license is not confirmed yet; verify before publishing.
+
+Tafsir Al-Muyassar (التفسير الميسر), King Fahd Complex, via Quranpedia.net (dump version 2026-08-10). Free to use in apps; a link to https://quranpedia.net is appreciated.
+
+Tafsir Al-Shaarawi (تفسير الشعراوي), via Quranpedia.net (dump version 2026-08-10). Free to use in apps; a link to https://quranpedia.net is appreciated.

@@ -1,0 +1,7 @@
+Ornament assets (assets/ornaments/)
+
+- Scan-derived ornaments (surah headers, page frames, ayah markers from the King Fahd Glorious Qur'an Printing Complex mushafs):
+  licence LicenseRef-KFGQPC (confirmed). The Complex permits reuse and republication for any purpose other than printing.
+  Attribution: "Traced from a mushaf printed by the King Fahd Glorious Qur'an Printing Complex; the ornament design belongs to the Complex."
+- Font-based ayah markers (Alkalami and related fonts): SIL Open Font License 1.1. Copyright notices are in the catalogue (quran-assets/catalog.json).
+- Full catalogue and sources: https://github.com/quran-ws/quran-assets
