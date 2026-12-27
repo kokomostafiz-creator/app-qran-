@@ -1,7 +1,7 @@
 name: quran_app
 description: تطبيق قرآن - المرحلة الأولى
 publish_to: "none"
-version: 1.0.4+6
+version: 1.1.0+7
 
 environment:
   sdk: ">=3.4.0 <4.0.0"
@@ -15,6 +15,8 @@ dependencies:
   shared_preferences: ^2.3.2
   just_audio: ^0.9.46
   just_audio_background: ^0.0.1-beta.17
+  audio_service: ^0.18.19
+  audio_session: ^0.1.25
   flutter_local_notifications: ^17.2.3
   timezone: ^0.9.4
   flutter_timezone: ^5.1.1

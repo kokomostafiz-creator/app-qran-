@@ -1,6 +1,8 @@
 import 'package:flutter/widgets.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import 'theme/app_theme.dart';
+
 enum AppLanguage { arabic, english }
 
 enum MushafPageColor { warm, white, black, ivoryPaper, texturedPaper, charcoal }
@@ -12,6 +14,7 @@ class AppSettings extends ChangeNotifier {
   static const _kFontSize = 'font_size';
   static const _kDarkMode = 'dark_mode';
   static const _kAmoled = 'amoled';
+  static const _kAccentColorIndex = 'accent_color_index';
   static const _kMuezzin = 'muezzin';
   static const _kTextFont = 'text_font';
   static const _kLanguage = 'language';
@@ -25,6 +28,7 @@ class AppSettings extends ChangeNotifier {
   static const _kReminderMinute = 'reminder_minute';
   static const _kNotificationPermissionPrompted =
       'notification_permission_prompted';
+  static const _kOnboardingSeen = 'onboarding_seen';
   static const _kMushafPageColor = 'mushaf_page_color';
   static const _kMushafToolbarAutoHide = 'mushaf_toolbar_auto_hide';
   static const _kMushafTextMode = 'mushaf_text_mode';
@@ -50,9 +54,28 @@ class AppSettings extends ChangeNotifier {
   double get fontSize => _prefs.getDouble(_kFontSize) ?? defaultFontSize;
   bool get darkMode => _prefs.getBool(_kDarkMode) ?? false;
   bool get amoled => _prefs.getBool(_kAmoled) ?? false;
+  int get accentColorIndex {
+    final idx = _prefs.getInt(_kAccentColorIndex) ?? 0;
+    return idx.clamp(0, AppColors.accentPresets.length - 1);
+  }
+
+  Color get accentColor => AppColors.accentPresets[accentColorIndex];
+
+  Future<void> setAccentColorIndex(int index) async {
+    final clamped = index.clamp(0, AppColors.accentPresets.length - 1);
+    await _prefs.setInt(_kAccentColorIndex, clamped);
+    notifyListeners();
+  }
+
   bool get muezzinOn => _prefs.getBool(_kMuezzin) ?? false;
   bool get notificationPermissionPrompted =>
       _prefs.getBool(_kNotificationPermissionPrompted) ?? false;
+  bool get onboardingSeen => _prefs.getBool(_kOnboardingSeen) ?? false;
+
+  Future<void> markOnboardingSeen() async {
+    await _prefs.setBool(_kOnboardingSeen, true);
+    notifyListeners();
+  }
   MushafPageColor get mushafPageColor {
     final value = _prefs.getString(_kMushafPageColor);
     return MushafPageColor.values.firstWhere(
@@ -238,6 +261,7 @@ class AppSettings extends ChangeNotifier {
         'fontSize': fontSize,
         'darkMode': darkMode,
         'amoled': amoled,
+        'accentColorIndex': accentColorIndex,
         'muezzinOn': muezzinOn,
         'textFont': textFont,
         'language': language == AppLanguage.english ? 'en' : 'ar',
@@ -269,6 +293,12 @@ class AppSettings extends ChangeNotifier {
     }
     if (state['amoled'] is bool) {
       await _prefs.setBool(_kAmoled, state['amoled'] as bool);
+    }
+    final accentIdx = state['accentColorIndex'];
+    if (accentIdx is num) {
+      await _prefs.setInt(
+          _kAccentColorIndex,
+          accentIdx.toInt().clamp(0, AppColors.accentPresets.length - 1));
     }
     if (state['muezzinOn'] is bool) {
       await _prefs.setBool(_kMuezzin, state['muezzinOn'] as bool);
