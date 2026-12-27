@@ -18,8 +18,13 @@ import 'surahs_screen.dart';
 import 'wird_screen.dart';
 
 class HomeScreen extends StatelessWidget {
-  const HomeScreen({super.key, required this.settings});
+  const HomeScreen({
+    super.key,
+    required this.settings,
+    this.embeddedInShell = false,
+  });
   final AppSettings settings;
+  final bool embeddedInShell;
 
   void _push(BuildContext context, Widget page) =>
       Navigator.of(context).push(MaterialPageRoute(builder: (_) => page));
@@ -75,40 +80,42 @@ class HomeScreen extends StatelessWidget {
           SizedBox(width: 4),
         ],
       ),
-      bottomNavigationBar: NavigationBar(
-        selectedIndex: 0,
-        onDestinationSelected: (i) {
-          switch (i) {
-            case 1:
-              _push(context, const FavoritesScreen());
-              break;
-            case 2:
-              _push(context, const HistoryScreen());
-              break;
-            case 3:
-              _push(context, SettingsScreen(settings: settings));
-              break;
-          }
-        },
-        destinations: [
-          NavigationDestination(
-              icon: const Icon(Icons.home_outlined),
-              selectedIcon: Icon(Icons.home_rounded, color: gold),
-              label: context.tr('home')),
-          NavigationDestination(
-              icon: const Icon(Icons.favorite_border_rounded),
-              selectedIcon: Icon(Icons.favorite_rounded, color: gold),
-              label: context.tr('favorites')),
-          NavigationDestination(
-              icon: const Icon(Icons.history_rounded),
-              selectedIcon: Icon(Icons.history_rounded, color: gold),
-              label: context.tr('history')),
-          NavigationDestination(
-              icon: const Icon(Icons.tune_rounded),
-              selectedIcon: Icon(Icons.tune_rounded, color: gold),
-              label: context.tr('settings')),
-        ],
-      ),
+      bottomNavigationBar: embeddedInShell
+          ? null
+          : NavigationBar(
+              selectedIndex: 0,
+              onDestinationSelected: (i) {
+                switch (i) {
+                  case 1:
+                    _push(context, const FavoritesScreen());
+                    break;
+                  case 2:
+                    _push(context, const HistoryScreen());
+                    break;
+                  case 3:
+                    _push(context, SettingsScreen(settings: settings));
+                    break;
+                }
+              },
+              destinations: [
+                NavigationDestination(
+                    icon: const Icon(Icons.home_outlined),
+                    selectedIcon: Icon(Icons.home_rounded, color: gold),
+                    label: context.tr('home')),
+                NavigationDestination(
+                    icon: const Icon(Icons.favorite_border_rounded),
+                    selectedIcon: Icon(Icons.favorite_rounded, color: gold),
+                    label: context.tr('favorites')),
+                NavigationDestination(
+                    icon: const Icon(Icons.history_rounded),
+                    selectedIcon: Icon(Icons.history_rounded, color: gold),
+                    label: context.tr('history')),
+                NavigationDestination(
+                    icon: const Icon(Icons.tune_rounded),
+                    selectedIcon: Icon(Icons.tune_rounded, color: gold),
+                    label: context.tr('settings')),
+              ],
+            ),
       body: SafeArea(
         top: false,
         child: ListView(

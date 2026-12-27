@@ -10,8 +10,14 @@ import 'data/home_widget_sync.dart';
 import 'data/quran_repository.dart';
 import 'notifications.dart';
 import 'services/account_service.dart';
+import 'screens/activity_screen.dart';
+import 'screens/azkar_screen.dart';
+import 'screens/focus_screen.dart';
 import 'screens/home_screen.dart';
+import 'screens/khatma_screen.dart';
+import 'screens/main_shell_screen.dart';
 import 'screens/mushaf_screen.dart';
+import 'screens/radio_screen.dart';
 import 'theme/app_theme.dart';
 
 void main() async {
@@ -96,8 +102,12 @@ class QuranApp extends StatelessWidget {
           title: isArabic ? 'القرآن الكريم' : 'Quran',
           debugShowCheckedModeBanner: false,
           themeMode: settings.darkMode ? ThemeMode.dark : ThemeMode.light,
-          theme: appTheme(dark: false),
-          darkTheme: appTheme(dark: true, amoled: settings.amoled),
+          theme: appTheme(dark: false, accent: settings.accentColor),
+          darkTheme: appTheme(
+            dark: true,
+            amoled: settings.amoled,
+            accent: settings.accentColor,
+          ),
           builder: (context, child) => SettingsScope(
             settings: settings,
             child: Directionality(
@@ -105,7 +115,17 @@ class QuranApp extends StatelessWidget {
               child: child!,
             ),
           ),
-          home: HomeScreen(settings: settings),
+          home: MainShellScreen(
+            initialIndex: 5,
+            pages: [
+              const FocusScreen(),
+              const ActivityScreen(),
+              const KhatmaScreen(),
+              const RadioScreen(),
+              const AzkarScreen(),
+              HomeScreen(settings: settings, embeddedInShell: true),
+            ],
+          ),
           routes: <String, WidgetBuilder>{
             '/widget_mushaf': (_) =>
                 MushafScreen(initialPage: settings.lastPage),
