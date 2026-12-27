@@ -28,6 +28,7 @@ class AppSettings extends ChangeNotifier {
   static const _kReminderMinute = 'reminder_minute';
   static const _kNotificationPermissionPrompted =
       'notification_permission_prompted';
+  static const _kOnboardingSeen = 'onboarding_seen';
   static const _kMushafPageColor = 'mushaf_page_color';
   static const _kMushafToolbarAutoHide = 'mushaf_toolbar_auto_hide';
   static const _kMushafTextMode = 'mushaf_text_mode';
@@ -69,6 +70,12 @@ class AppSettings extends ChangeNotifier {
   bool get muezzinOn => _prefs.getBool(_kMuezzin) ?? false;
   bool get notificationPermissionPrompted =>
       _prefs.getBool(_kNotificationPermissionPrompted) ?? false;
+  bool get onboardingSeen => _prefs.getBool(_kOnboardingSeen) ?? false;
+
+  Future<void> markOnboardingSeen() async {
+    await _prefs.setBool(_kOnboardingSeen, true);
+    notifyListeners();
+  }
   MushafPageColor get mushafPageColor {
     final value = _prefs.getString(_kMushafPageColor);
     return MushafPageColor.values.firstWhere(

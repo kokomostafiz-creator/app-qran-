@@ -17,6 +17,7 @@ import 'screens/home_screen.dart';
 import 'screens/khatma_screen.dart';
 import 'screens/main_shell_screen.dart';
 import 'screens/mushaf_screen.dart';
+import 'screens/onboarding_screen.dart';
 import 'screens/radio_screen.dart';
 import 'theme/app_theme.dart';
 
@@ -115,17 +116,22 @@ class QuranApp extends StatelessWidget {
               child: child!,
             ),
           ),
-          home: MainShellScreen(
-            initialIndex: 5,
-            pages: [
-              const FocusScreen(),
-              const ActivityScreen(),
-              const KhatmaScreen(),
-              const RadioScreen(),
-              const AzkarScreen(),
-              HomeScreen(settings: settings, embeddedInShell: true),
-            ],
-          ),
+          home: settings.onboardingSeen
+              ? MainShellScreen(
+                  initialIndex: 5,
+                  pages: [
+                    const FocusScreen(),
+                    const ActivityScreen(),
+                    const KhatmaScreen(),
+                    const RadioScreen(),
+                    const AzkarScreen(),
+                    HomeScreen(settings: settings, embeddedInShell: true),
+                  ],
+                )
+              : OnboardingScreen(
+                  settings: settings,
+                  onFinished: () {},
+                ),
           routes: <String, WidgetBuilder>{
             '/widget_mushaf': (_) =>
                 MushafScreen(initialPage: settings.lastPage),
